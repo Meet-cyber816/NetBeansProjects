@@ -1,0 +1,8 @@
+com/mycompany/abstractfactory/CarAsia.class
+com/mycompany/abstractfactory/CarAus.class
+com/mycompany/abstractfactory/CarEurope.class
+com/mycompany/abstractfactory/AbstractFactory.class
+com/mycompany/abstractfactory/CarAsiaSpec.class
+com/mycompany/abstractfactory/CarEuSpec.class
+com/mycompany/abstractfactory/Car.class
+com/mycompany/abstractfactory/CarAuSpec.class
